@@ -1,6 +1,6 @@
 *Русская версия: [README.ru.md](README.ru.md).*
 
-# FoNMod — mod loader & mods for Force of Nature (Steam AppID 568570)
+# FoNMod — mod loader & mods for [Force of Nature](https://store.steampowered.com/app/568570/Force_of_Nature/)
 
 This project contains a mod loader for the .NET game (C# / .NET 3.5, .NET Reactor obfuscation),
 an exe patcher, two ready-made mods (**Sprint**, **Minimap**) and built-in QoL core fixes.
